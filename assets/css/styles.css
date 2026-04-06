@@ -1,0 +1,84 @@
+body {
+    background: linear-gradient(180deg, #0b0f2a 0%, #020412 100%);
+    color: #e6e9ff;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    padding-top: 70px;
+    line-height: 1.6;
+}
+
+.navbar {
+    background: rgba(11, 15, 42, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#banner {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("../img/banner.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+#banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transition: backdrop-filter 0.4s ease;
+    pointer-events: none;
+}
+
+#banner.blur::after {
+    backdrop-filter: blur(6px);
+}
+
+.banner-content {
+    z-index: 1;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center; /* Центрує вміст всередині банера */
+}
+
+/* --- ДОДАНИЙ БЛОК ДЛЯ ЛОГОТИПА --- */
+.logo {
+    width: 90px;           /* Збільшили розмір (було 40px) */
+    height: 90px;          /* Висота така ж, щоб коло було рівним */
+    object-fit: cover;     
+    border-radius: 50%;    
+    display: block;        
+    margin: 0 auto 20px;   /* Центрування та трохи більший відступ до тексту */
+    border: 2px solid rgba(255, 255, 255, 0.3); /* Зробили рамку чіткішою */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Додали тінь для об'єму */
+}
+/* ---------------------------------- */
+
+.section-block {
+    margin-top: 50px;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    border-left: 4px solid #effcff; /* Блакитний акцент */
+}
+
+.carousel img {
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.gallery-grid img {
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery-grid img:hover {
+    transform: translateY(-5px);
+    filter: brightness(1.2);
+    box-shadow: 0 5px 15px rgba(234, 252, 255, 0.4);
+}
